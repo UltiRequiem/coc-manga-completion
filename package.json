@@ -60,5 +60,5 @@
     "coc.nvim": ">=0.0.57",
     "standard": "^17.1.2"
   },
-  "packageManager": "pnpm@12.6.0"
+  "packageManager": "pnpm@12.10.0"
 }
